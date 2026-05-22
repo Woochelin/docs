@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Generated exports
+*.pdf
+*.docx
+*.pptx
+
